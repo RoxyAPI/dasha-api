@@ -5,11 +5,11 @@
     "": {
       "name": "dasha-api",
       "dependencies": {
-        "@roxyapi/sdk": "^1.2.33",
+        "@roxyapi/sdk": "^1.2.80",
       },
     },
   },
   "packages": {
-    "@roxyapi/sdk": ["@roxyapi/sdk@1.2.33", "", {}, "sha512-qL9aK4+Xol5/OXhAsy8FzqcoGRyAKhnB0rtkU7+061L+Ebg4RNdwcqO01PHQNmeS+OXfAWLtRObwg/OwXGqFYg=="],
+    "@roxyapi/sdk": ["@roxyapi/sdk@1.2.80", "", {}, "sha512-qVoE8bGLC5vDgBT7fvSMLm+G/o7a9t4ey9FDzpRPhc+5fr+r/MQXrbLDJkqTJD8JD5ZuqrQhG9MmRk9o5ZayPQ=="],
   }
 }
